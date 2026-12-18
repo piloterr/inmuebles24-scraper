@@ -8,15 +8,15 @@
 
 The **Piloterr Inmuebles24 Scraper API** lets you extract public data from Inmuebles24 as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
-- **Inmuebles24 Ad API** — Read one Inmuebles24 listing from its URL.
-- **Inmuebles24 Search API** — Search Inmuebles24 listings by place or results URL.
+- **Inmuebles24 Ad API** — Inmuebles24 listing API: read one property listing from its URL, with the price, covered area, address and full listing description.
+- **Inmuebles24 Search API** — Search Inmuebles24 property listings by place or results URL.
 
 Use it for property price monitoring, market analytics, investment sourcing or rental yield models.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Inmuebles24 Ad API](#inmuebles24-ad-api) | `/v2/inmuebles24/ad` | 200 | Read one Inmuebles24 listing from its URL. Returns the price, the covered area, the address and the full listing text. |
-| [Inmuebles24 Search API](#inmuebles24-search-api) | `/v2/inmuebles24/search` | 200 | Search Inmuebles24 listings by place or results URL. Returns price, location, area and pagination. |
+| [Inmuebles24 Ad API](#inmuebles24-ad-api) | `/v2/inmuebles24/ad` | 200 | Inmuebles24 listing API |
+| [Inmuebles24 Search API](#inmuebles24-search-api) | `/v2/inmuebles24/search` | 200 | Search Inmuebles24 property listings by place or results URL. Returns the asking price in MXN or USD, location, area and pagination. |
 
 ## Table of contents
 
@@ -47,7 +47,7 @@ pip install requests        # Python
 
 ## Inmuebles24 Ad API
 
-Read one Inmuebles24 listing from its URL. Returns the price, the covered area, the address and the full listing text.
+Inmuebles24 listing API: read one property listing from its URL, with the price, covered area, address and full listing description.
 
 `GET | POST https://api.piloterr.com/v2/inmuebles24/ad` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -186,7 +186,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## Inmuebles24 Search API
 
-Search Inmuebles24 listings by place or results URL. Returns price, location, area and pagination.
+Search Inmuebles24 property listings by place or results URL. Returns the asking price in MXN or USD, location, area and pagination.
 
 `GET | POST https://api.piloterr.com/v2/inmuebles24/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
